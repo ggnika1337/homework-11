@@ -1,0 +1,43 @@
+[
+  {
+    "id": "1",
+    "name": "Lionel Messi",
+    "country": "Argentina"
+  },
+  {
+    "id": "2",
+
+    "name": "Cristiano Ronaldo",
+    "country": "Portugal"
+  },
+  {
+    "id": "3",
+
+    "name": "Kylian Mbappe",
+    "country": "France"
+  },
+  {
+    "id": "4",
+
+    "name": "Erling Haaland",
+    "country": "Norway"
+  },
+  {
+    "id": "5",
+
+    "name": "Khvicha Kvaratskhelia",
+    "country": "Georgia"
+  },
+  {
+    "id": "6",
+
+    "name": "Giorgi Mamardashvili",
+    "country": "Georgia"
+  },
+  {
+    "id": "7",
+
+    "name": "Franz Beckenbauer",
+    "country": "Germany"
+  }
+]
